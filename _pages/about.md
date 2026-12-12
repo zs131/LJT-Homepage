@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year Ph.D. candidate at the [HKUST NLP Group](https://github.com/HKUSTNLP), Hong Kong University of Science and Technology (HKUST), supervised by Professor Junxian He. Before that, I completed my B.Eng. at Shanghai Jiao Tong University (SJTU) in June 2024, where I was also advised by Professor Junxian He during my undergraduate studies.
+I am a first-year Ph.D. candidate at the HKUST NLP Group, Hong Kong University of Science and Technology (HKUST), supervised by Professor Junxian He. Before that, I completed my B.Eng. at Shanghai Jiao Tong University (SJTU) in June 2024, where I was also advised by Professor Junxian He during my undergraduate studies.
 
 My research focuses on natural language processing and machine learning. My research interests include:
 
@@ -40,11 +40,11 @@ Publications
 ======
 (\* denotes first author)
 
-1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**<br/>**Junteng Liu\***, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He<br/>*Arxiv*, 2025. ([Code](https://github.com/HKUSTNLP/SynLogic))
+1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**<br/>**Junteng Liu\***, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He<br/>*Arxiv*, 2025. (Code available on GitHub)
 
-2. **On the Perception Bottleneck of VLMs for Chart Understanding**<br/>**Junteng Liu\***, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He<br/>*Arxiv*, 2025. ([Code](https://github.com/Vision4Chart/Vision4Chart))
+2. **On the Perception Bottleneck of VLMs for Chart Understanding**<br/>**Junteng Liu\***, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He<br/>*Arxiv*, 2025. (Code available on GitHub: Vision4Chart)
 
-3. **On the Universal Truthfulness Hyperplane Inside LLMs**<br/>**Junteng Liu\***, Shiqi Chen, Yu Cheng, Junxian He<br/>*EMNLP 2024*. ([Code](https://github.com/Vicent0205/Universal_Truthfulness_Hyperplane))
+3. **On the Universal Truthfulness Hyperplane Inside LLMs**<br/>**Junteng Liu\***, Shiqi Chen, Yu Cheng, Junxian He<br/>*EMNLP 2024*. (Code available on GitHub: Universal_Truthfulness_Hyperplane)
 
 4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation**<br/>Shiqi Chen, Miao Xiong, **Junteng Liu**, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He<br/>*ICML 2024*.
 
