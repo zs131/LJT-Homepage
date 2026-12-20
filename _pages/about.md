@@ -1,13 +1,13 @@
 ---
 permalink: /
-title: "Junteng Liu (刘峻竹)"
+title: "Junteng Liu"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I am a first-year Ph.D. candidate (2024-Present) in Computer Science at the [Hong Kong University of Science and Technology (HKUST)](https://www.ust.hk/), working in the [HKUST NLP Group](https://hkunlp.github.io/) under the supervision of [Professor Junxian He](https://home.pages.me/~jxhe/). Before joining HKUST, I received my B.Eng. degree from [Shanghai Jiao Tong University (SJTU)](https://www.sjtu.edu.cn/) in June 2024, where I was also previously advised by Professor Junxian He during my undergraduate studies. During my undergraduate studies, I received the Zhiyuan Honor Scholarship from Shanghai Jiao Tong University.
+I am a first-year Ph.D. candidate (2024-Present) in Computer Science at the Hong Kong University of Science and Technology (HKUST), working in the HKUST NLP Group under the supervision of Professor Junxian He. Before joining HKUST, I received my B.Eng. degree from Shanghai Jiao Tong University (SJTU) in June 2024, where I studied from 2020 to 2024 and was also previously advised by Professor Junxian He during my undergraduate studies. During my undergraduate studies, I received the Zhiyuan Honor Scholarship at Shanghai Jiao Tong University.
 
 My research focuses on natural language processing and machine learning. My research interests include:
 
@@ -19,7 +19,7 @@ You can also find my publications on [Google Scholar](https://scholar.google.com
 
 Research Experience
 ======
-* **Research Intern**, [MINIMAX](https://www.minimaxi.com/) (February 2025 - Present)
+* **Research Intern**, MINIMAX (February 2025 - Present)
 
 * **Research Intern**, Tencent WXG (June 2024 - September 2024)
   * Advisor: Zifei Shan
@@ -34,7 +34,8 @@ Education
 
 Publications
 ======
-{% raw %}My full publication list is also available on the [publications page]({{ base_path }}/publications/).{% endraw %}
+{% include base_path %}
+My full publication list is also available on the [publications page]({{ base_path }}/publications/).
 
 1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond**
    **Junteng Liu**, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. *arXiv*, 2025. (First author; code available on GitHub)
